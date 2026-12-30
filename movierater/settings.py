@@ -68,6 +68,12 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
 ]
 
+CORS_ORIGIN_WHITELIST = [
+    "http://localhost:3000",
+    "https://movie-rater-600b2.firebaseapp.com",
+    "https://movie-rater-600b2.web.app",
+]
+
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
